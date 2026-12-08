@@ -1,0 +1,150 @@
+{
+ "id": "machli-jal-ki-rani-hai",
+ "title": {
+  "hindi": "मछली जल की रानी है",
+  "roman": "Machli Jal Ki Rani Hai"
+ },
+ "song": "sounds/song_intro.mp3",
+ "story": {
+  "cover": "images/cover.jpg",
+  "intro": "sounds/say_intro.mp3",
+  "praise": [
+   "sounds/say_praise_1.mp3",
+   "sounds/say_praise_2.mp3",
+   "sounds/say_praise_3.mp3",
+   "sounds/say_praise_4.mp3"
+  ],
+  "end": "sounds/say_end.mp3",
+  "steps": [
+   {
+    "id": "katora",
+    "kind": "taps",
+    "picture": "images/katora.jpg",
+    "say": "sounds/say_katora.mp3",
+    "song": "sounds/song_katora.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.61,
+      "y": 0.52,
+      "r": 0.07
+     }
+    ]
+   },
+   {
+    "id": "bulbule",
+    "kind": "bubbles",
+    "picture": "images/bulbule.jpg",
+    "say": "sounds/say_bulbule.mp3",
+    "song": "sounds/song_bulbule.mp3",
+    "count": 8
+   },
+   {
+    "id": "haath",
+    "kind": "taps",
+    "picture": "images/haath.jpg",
+    "say": "sounds/say_haath.mp3",
+    "song": "sounds/song_haath.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.455,
+      "y": 0.62,
+      "r": 0.05
+     }
+    ]
+   },
+   {
+    "id": "pyaali",
+    "kind": "taps",
+    "picture": "images/pyaali.jpg",
+    "say": "sounds/say_pyaali.mp3",
+    "song": "sounds/song_pyaali.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.4,
+      "y": 0.64,
+      "r": 0.06
+     }
+    ]
+   },
+   {
+    "id": "daana",
+    "kind": "feed",
+    "picture": "images/daana.jpg",
+    "say": "sounds/say_daana.mp3",
+    "song": "sounds/song_daana.mp3",
+    "target": {
+     "x": 0.58,
+     "y": 0.52,
+     "r": 0.06
+    },
+    "tool": {
+     "image": "images/daana.png",
+     "at": {
+      "x": 0.93,
+      "y": 0.17
+     },
+     "tip": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "size": 200
+    },
+    "count": 3
+   },
+   {
+    "id": "dost",
+    "kind": "taps",
+    "picture": "images/dost.jpg",
+    "say": "sounds/say_dost.mp3",
+    "song": "sounds/song_dost.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.36,
+      "y": 0.37,
+      "r": 0.07
+     },
+     {
+      "x": 0.71,
+      "y": 0.5,
+      "r": 0.08
+     }
+    ]
+   },
+   {
+    "id": "pyaar",
+    "kind": "taps",
+    "picture": "images/pyaar.jpg",
+    "say": "sounds/say_pyaar.mp3",
+    "song": "sounds/song_pyaar.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.35,
+      "y": 0.4,
+      "r": 0.06
+     },
+     {
+      "x": 0.53,
+      "y": 0.6,
+      "r": 0.05
+     }
+    ]
+   }
+  ]
+ },
+ "page": {
+  "title": "मछली जल की रानी है (Machli Jal Ki Rani Hai): मछली का खेल",
+  "description": "अंसु बिल्ला के साथ खेलो: शीशे का कटोरा छुओ, पानी के बुलबुले फोड़ो और सुनहरी मछली को दाना खिलाओ, गाने के साथ! 2 से 6 साल के बच्चों के लिए।",
+  "url": "https://games.bytebunch.com/ansubilla/machli-jal-ki-rani-hai/",
+  "image": "https://games.bytebunch.com/ansubilla/images/machli-jal-ki-rani-hai.jpg",
+  "site": "ByteBunch Games",
+  "ages": [
+   2,
+   6
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "id": "twinkle-twinkle-little-star",
+ "title": {
+  "english": "Twinkle Twinkle Little Star"
+ },
+ "song": "sounds/song_intro.mp3",
+ "story": {
+  "cover": "images/cover.jpg",
+  "intro": "sounds/say_intro.mp3",
+  "praise": [
+   "sounds/say_praise_1.mp3",
+   "sounds/say_praise_2.mp3",
+   "sounds/say_praise_3.mp3",
+   "sounds/say_praise_4.mp3"
+  ],
+  "numbers": [
+   "sounds/say_n1.mp3",
+   "sounds/say_n2.mp3",
+   "sounds/say_n3.mp3",
+   "sounds/say_n4.mp3",
+   "sounds/say_n5.mp3"
+  ],
+  "end": "sounds/say_end.mp3",
+  "steps": [
+   {
+    "id": "star",
+    "kind": "taps",
+    "picture": "images/star.jpg",
+    "say": "sounds/say_star.mp3",
+    "song": "sounds/song_star.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.627,
+      "y": 0.08,
+      "r": 0.05
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "kind": "reveal",
+    "picture": "images/dusk.jpg",
+    "say": "sounds/say_night.mp3",
+    "song": "sounds/song_night.mp3",
+    "target": {
+     "x": 0.5,
+     "y": 0.14,
+     "r": 0.3
+    },
+    "after": "images/night.jpg"
+   },
+   {
+    "id": "stars",
+    "kind": "count",
+    "picture": "images/stars.jpg",
+    "say": "sounds/say_stars.mp3",
+    "song": "sounds/song_stars.mp3",
+    "count": 5,
+    "places": [
+     {
+      "x": 0.27,
+      "y": 0.36
+     },
+     {
+      "x": 0.4,
+      "y": 0.55
+     },
+     {
+      "x": 0.3,
+      "y": 0.76
+     },
+     {
+      "x": 0.648,
+      "y": 0.435
+     },
+     {
+      "x": 0.74,
+      "y": 0.68
+     }
+    ]
+   },
+   {
+    "id": "tuck",
+    "kind": "taps",
+    "picture": "images/tuck.jpg",
+    "say": "sounds/say_tuck.mp3",
+    "song": "sounds/song_tuck.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.36,
+      "y": 0.9,
+      "r": 0.055
+     },
+     {
+      "x": 0.52,
+      "y": 0.88,
+      "r": 0.055
+     },
+     {
+      "x": 0.68,
+      "y": 0.93,
+      "r": 0.05
+     }
+    ]
+   },
+   {
+    "id": "clouds",
+    "kind": "away",
+    "picture": "images/clouds.jpg",
+    "say": "sounds/say_clouds.mp3",
+    "song": "sounds/song_clouds.mp3",
+    "places": [
+     {
+      "x": 0.8,
+      "y": 0.11
+     },
+     {
+      "x": 0.9,
+      "y": 0.25
+     },
+     {
+      "x": 0.84,
+      "y": 0.39
+     }
+    ],
+    "size": 330,
+    "after": "images/clouds.jpg",
+    "things": [
+     "images/cloud_1.png",
+     "images/cloud_2.png",
+     "images/cloud_3.png"
+    ]
+   },
+   {
+    "id": "lamp",
+    "kind": "lamp",
+    "picture": "images/lamp.jpg",
+    "say": "sounds/say_lamp.mp3",
+    "song": "sounds/song_lamp.mp3",
+    "target": {
+     "x": 0.383,
+     "y": 0.48,
+     "r": 0.035
+    },
+    "sleeper": {
+     "x": 0.383,
+     "y": 0.44
+    }
+   }
+  ]
+ },
+ "page": {
+  "title": "Twinkle Twinkle Little Star: a Bedtime Star Game for Kids Aged 2 to 6",
+  "description": "Play Twinkle Twinkle Little Star with Ansu the kitten: touch the star, make it night, count the stars and tuck Ansu in, singing along. Ages 2 to 6.",
+  "url": "https://games.bytebunch.com/ansubilla/twinkle-twinkle-little-star/",
+  "image": "https://games.bytebunch.com/ansubilla/images/twinkle-twinkle-little-star.jpg",
+  "site": "ByteBunch Games",
+  "ages": [
+   2,
+   6
+  ]
+ }
+}

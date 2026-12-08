@@ -4,16 +4,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://games.bytebunch.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://games.bytebunch.com/assets/ansu-billa-800.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://games.bytebunch.com/ansubilla/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/fruit-basket-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/rain-rain-go-away-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/my-eyes-my-ears-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/ansu-eats-his-veggies-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/twinkle-twinkle-little-star-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/machli-jal-ki-rani-hai-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/banner-1400.jpg</image:loc></image:image>
   </url>
   <url>
@@ -79,5 +81,15 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://games.bytebunch.com/ansubilla/sabzi-sabzi-rang-birangi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://games.bytebunch.com/ansubilla/ansu-eats-his-veggies/"/>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/sabzi-sabzi-rang-birangi.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://games.bytebunch.com/ansubilla/twinkle-twinkle-little-star/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/twinkle-twinkle-little-star.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://games.bytebunch.com/ansubilla/machli-jal-ki-rani-hai/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/machli-jal-ki-rani-hai.jpg</image:loc></image:image>
   </url>
 </urlset>
