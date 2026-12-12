@@ -4,18 +4,19 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://games.bytebunch.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://games.bytebunch.com/assets/ansu-billa-800.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://games.bytebunch.com/ansubilla/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/fruit-basket-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/rain-rain-go-away-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/my-eyes-my-ears-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/ansu-eats-his-veggies-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/twinkle-twinkle-little-star-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/machli-jal-ki-rani-hai-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/ansus-phonics-song-1200.jpg</image:loc></image:image>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/banner-1400.jpg</image:loc></image:image>
   </url>
   <url>
@@ -91,5 +92,10 @@
     <loc>https://games.bytebunch.com/ansubilla/machli-jal-ki-rani-hai/</loc>
     <lastmod>2026-12-09</lastmod>
     <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/machli-jal-ki-rani-hai.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://games.bytebunch.com/ansubilla/ansus-phonics-song/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://games.bytebunch.com/ansubilla/images/ansus-phonics-song.jpg</image:loc></image:image>
   </url>
 </urlset>

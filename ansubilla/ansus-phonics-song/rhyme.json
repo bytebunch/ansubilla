@@ -1,0 +1,151 @@
+{
+ "id": "ansus-phonics-song",
+ "title": {
+  "english": "Ansu's Phonics Song"
+ },
+ "song": "sounds/song_intro.mp3",
+ "story": {
+  "cover": "images/cover.jpg",
+  "intro": "sounds/say_intro.mp3",
+  "praise": [
+   "sounds/say_praise_1.mp3",
+   "sounds/say_praise_2.mp3",
+   "sounds/say_praise_3.mp3",
+   "sounds/say_praise_4.mp3"
+  ],
+  "end": "sounds/say_end.mp3",
+  "steps": [
+   {
+    "id": "apple",
+    "kind": "taps",
+    "picture": "images/apple.jpg",
+    "say": "sounds/say_apple.mp3",
+    "song": "sounds/song_apple.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.383,
+      "y": 0.15,
+      "r": 0.055
+     }
+    ]
+   },
+   {
+    "id": "ball",
+    "kind": "taps",
+    "picture": "images/ball.jpg",
+    "say": "sounds/say_ball.mp3",
+    "song": "sounds/song_ball.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.458,
+      "y": 0.7,
+      "r": 0.08
+     }
+    ]
+   },
+   {
+    "id": "drum",
+    "kind": "taps",
+    "picture": "images/drum.jpg",
+    "say": "sounds/say_drum.mp3",
+    "song": "sounds/song_drum.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.547,
+      "y": 0.76,
+      "r": 0.09
+     }
+    ]
+   },
+   {
+    "id": "elephant",
+    "kind": "taps",
+    "picture": "images/elephant.jpg",
+    "say": "sounds/say_elephant.mp3",
+    "song": "sounds/song_elephant.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.31,
+      "y": 0.3,
+      "r": 0.12
+     }
+    ]
+   },
+   {
+    "id": "kite",
+    "kind": "taps",
+    "picture": "images/kite.jpg",
+    "say": "sounds/say_kite.mp3",
+    "song": "sounds/song_kite.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.182,
+      "y": 0.54,
+      "r": 0.1
+     }
+    ]
+   },
+   {
+    "id": "octopus",
+    "kind": "taps",
+    "picture": "images/octopus.jpg",
+    "say": "sounds/say_octopus.mp3",
+    "song": "sounds/song_octopus.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.375,
+      "y": 0.58,
+      "r": 0.075
+     }
+    ]
+   },
+   {
+    "id": "duck",
+    "kind": "taps",
+    "picture": "images/duck.jpg",
+    "say": "sounds/say_duck.mp3",
+    "song": "sounds/song_duck.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.12,
+      "y": 0.82,
+      "r": 0.1
+     }
+    ]
+   },
+   {
+    "id": "zebra",
+    "kind": "taps",
+    "picture": "images/zebra.jpg",
+    "say": "sounds/say_zebra.mp3",
+    "song": "sounds/song_zebra.mp3",
+    "effect": "sparkle",
+    "places": [
+     {
+      "x": 0.355,
+      "y": 0.35,
+      "r": 0.1
+     }
+    ]
+   }
+  ]
+ },
+ "page": {
+  "title": "Ansu's Phonics Song: an ABC Game for Kids Aged 2 to 6 (A for Apple, B for Ball)",
+  "description": "Play the phonics song with Ansu the kitten: A for apple, B for ball, D for drum, all the way to Z for zebra. Tap each one and sing along. Ages 2 to 6.",
+  "url": "https://games.bytebunch.com/ansubilla/ansus-phonics-song/",
+  "image": "https://games.bytebunch.com/ansubilla/images/ansus-phonics-song.jpg",
+  "site": "ByteBunch Games",
+  "ages": [
+   2,
+   6
+  ]
+ }
+}
